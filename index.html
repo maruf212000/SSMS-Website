@@ -2,7 +2,7 @@
 <html lang="en-US">
 
 <head>
-  <title>SSMS Engineers | Pharmaceutical Processing Machinery Manufacturer</title>
+  <title>Pharma Machinery Manufacturer in Ahmedabad | SSMS Engineers</title>
   
   <!-- SEO Meta Tags -->
   
@@ -14,7 +14,7 @@
   
   <!-- Open Graph Meta Tags -->
   
-    <meta property="og:title" content="SSMS Engineers | Pharmaceutical Processing Machinery Manufacturer">
+    <meta property="og:title" content="Pharma Machinery Manufacturer in Ahmedabad | SSMS Engineers">
   
   
     <meta property="og:description" content="GMP-compliant pharmaceutical processing machinery by SSMS Engineers — granulation, drying, blending, milling and coating equipment from lab to production scale.">
@@ -30,7 +30,7 @@
   <!-- Twitter Card Meta Tags -->
   <meta name="twitter:card" content="summary_large_image">
   
-    <meta name="twitter:title" content="SSMS Engineers | Pharmaceutical Processing Machinery Manufacturer">
+    <meta name="twitter:title" content="Pharma Machinery Manufacturer in Ahmedabad | SSMS Engineers">
   
   
     <meta name="twitter:description" content="GMP-compliant pharmaceutical processing machinery by SSMS Engineers — granulation, drying, blending, milling and coating equipment from lab to production scale.">
@@ -40,6 +40,7 @@
   
   
   <link rel="stylesheet" href="./assets/css/main-slider.css">
+  <script defer src="./assets/js/track.js"></script>
   
   <link rel="preload" as="image" href="./assets/img/Products/RMG.png" fetchpriority="high">
   
@@ -136,8 +137,8 @@
     <path d="M13.25 21.59c2.88 5.66 7.51 10.29 13.18 13.17l4.4-4.41c.55-.55 1.34-.71 2.03-.49C35.1 30.6 37.51 31 40 31c1.11 0 2 .89 2 2v7c0 1.11-.89 2-2 2C21.22 42 6 26.78 6 8c0-1.11.9-2 2-2h7c1.11 0 2 .89 2 2 0 2.49.4 4.9 1.14 7.14.22.69.06 1.48-.49 2.03l-4.4 4.42z" />
   </svg>
   <div class="topbar-contact-details">
-    <p>+91-9727792615 / +91-9924688786</p>
-    <span>info@ssmsengineers.com</span>
+    <p><a href="tel:+919727792615">+91-9727792615</a> / <a href="tel:+919924688786">+91-9924688786</a></p>
+    <span><a href="mailto:info@ssmsengineers.com">info@ssmsengineers.com</a></span>
   </div>
 </div>
 <div class="topbar-info-btn-section">
@@ -176,8 +177,8 @@
     <path d="M13.25 21.59c2.88 5.66 7.51 10.29 13.18 13.17l4.4-4.41c.55-.55 1.34-.71 2.03-.49C35.1 30.6 37.51 31 40 31c1.11 0 2 .89 2 2v7c0 1.11-.89 2-2 2C21.22 42 6 26.78 6 8c0-1.11.9-2 2-2h7c1.11 0 2 .89 2 2 0 2.49.4 4.9 1.14 7.14.22.69.06 1.48-.49 2.03l-4.4 4.42z" />
   </svg>
   <div class="topbar-contact-details">
-    <p>+91-9727792615 / +91-9924688786</p>
-    <span>info@ssmsengineers.com</span>
+    <p><a href="tel:+919727792615">+91-9727792615</a> / <a href="tel:+919924688786">+91-9924688786</a></p>
+    <span><a href="mailto:info@ssmsengineers.com">info@ssmsengineers.com</a></span>
   </div>
 </div>
 <div class="topbar-info-btn-section">
@@ -283,7 +284,8 @@
   </div>
 </div>
     <div id="main-content">
-      <div class="hero-slider main-container" id="hero">
+      <h1 class="home-h1">Pharmaceutical Machinery Manufacturer in Ahmedabad</h1>
+<div class="hero-slider main-container" id="hero">
   <div class="swiper-container hero-container">
     <div class="swiper-wrapper">
       
@@ -294,9 +296,9 @@
               <div class="hero-subtitle animate-fade-up" data-delay="0.2s">
                 Rapid Mixer Granulator
               </div>
-              <h1 class="hero-title animate-fade-up" data-delay="0.4s">
+              <h2 class="hero-title animate-fade-up" data-delay="0.4s">
                 Advanced Granulation Technology
-              </h1>
+              </h2>
               <p class="hero-tagline animate-fade-up" data-delay="0.6s">
                 Precision wet granulation with pneumatic controls for consistent pharmaceutical manufacturing
               </p>
@@ -343,9 +345,9 @@
               <div class="hero-subtitle animate-fade-up" data-delay="0.2s">
                 Fluid Bed Dryer/Processor
               </div>
-              <h1 class="hero-title animate-fade-up" data-delay="0.4s">
+              <h2 class="hero-title animate-fade-up" data-delay="0.4s">
                 Efficient Drying Solutions
-              </h1>
+              </h2>
               <p class="hero-tagline animate-fade-up" data-delay="0.6s">
                 Advanced drying technology with uniform heat distribution for pharmaceutical batch processing
               </p>
@@ -392,9 +394,9 @@
               <div class="hero-subtitle animate-fade-up" data-delay="0.2s">
                 Autocoater
               </div>
-              <h1 class="hero-title animate-fade-up" data-delay="0.4s">
+              <h2 class="hero-title animate-fade-up" data-delay="0.4s">
                 Professional Coating Systems
-              </h1>
+              </h2>
               <p class="hero-tagline animate-fade-up" data-delay="0.6s">
                 Precision film and enteric coating with automated discharge for high-quality pharmaceutical coating
               </p>
@@ -477,6 +479,7 @@
         slideChangeTransitionStart: function () {
           // Reset animations on slide change
           const activeSlide = this.slides[this.activeIndex];
+          if (!activeSlide) return;
           const animatedElements = activeSlide.querySelectorAll(
             '[class*="animate-"]'
           );
@@ -488,6 +491,7 @@
         slideChangeTransitionEnd: function () {
           // Trigger animations on new slide
           const activeSlide = this.slides[this.activeIndex];
+          if (!activeSlide) return;
           const animatedElements = activeSlide.querySelectorAll(
             '[class*="animate-"]'
           );
@@ -504,7 +508,7 @@
 
     // Trigger initial animations
     setTimeout(function () {
-      const firstSlide = document.querySelector(".hero-slide");
+      const firstSlide = heroSwiper.slides[heroSwiper.activeIndex];
       if (firstSlide) {
         const animatedElements = firstSlide.querySelectorAll(
           '[class*="animate-"]'
@@ -549,12 +553,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/rapid-mixer-granulator"
-            title="Rapid Mixer Granulator - High-efficiency RMG for pharmaceutical wet granulation. Pneumatic discharge, 3-blade impeller, SS 316 contact parts. Lab to 600L capacity."
+            title="Rapid Mixer Granulator - Rapid mixer granulator (RMG) manufacturer in Ahmedabad. Pneumatic discharge, 3-blade impeller, SS 316 contact parts, lab to 600L. Request a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/RMG.png"
-                alt="Rapid Mixer Granulator - High-efficiency RMG for pharmaceutical wet granulation. Pneumatic discharge, 3-blade impeller, SS 316 contact parts. Lab to 600L capacity."
+                alt="Rapid Mixer Granulator - Rapid mixer granulator (RMG) manufacturer in Ahmedabad. Pneumatic discharge, 3-blade impeller, SS 316 contact parts, lab to 600L. Request a quote."
                 loading="lazy"
               />
             </div>
@@ -572,12 +576,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/fluid-bed-dryer"
-            title="Fluid Bed Dryer/Processor (FBD/FBP) - Advanced FBD/FBP for pharmaceutical drying and processing. Manual controls, SS 316 contact parts, exhaust blower, pneumatic shaking. Dual-function capability. Lab to 300L."
+            title="Fluid Bed Dryer/Processor (FBD/FBP) - Fluid bed dryer and processor (FBD/FBP) manufacturer in Ahmedabad. SS 316 contact parts, pneumatic shaking, lab to 300L. Request a quote today."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/FBD_new.png"
-                alt="Fluid Bed Dryer/Processor (FBD/FBP) - Advanced FBD/FBP for pharmaceutical drying and processing. Manual controls, SS 316 contact parts, exhaust blower, pneumatic shaking. Dual-function capability. Lab to 300L."
+                alt="Fluid Bed Dryer/Processor (FBD/FBP) - Fluid bed dryer and processor (FBD/FBP) manufacturer in Ahmedabad. SS 316 contact parts, pneumatic shaking, lab to 300L. Request a quote today."
                 loading="lazy"
               />
             </div>
@@ -595,12 +599,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/autocoater"
-            title="Autocoater - Advanced automated pan coater for film and enteric coating. 53% perforated pan, VFD speed control, wet scrubber exhaust, Spray Tech guns. 10&#34; to 66&#34; capacities."
+            title="Autocoater - Auto coater manufacturer in Ahmedabad for film and enteric coating. 53% perforated pan, VFD control, 10&#34; to 66&#34; capacities. Request a quote today."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/AutoCoater.png"
-                alt="Autocoater - Advanced automated pan coater for film and enteric coating. 53% perforated pan, VFD speed control, wet scrubber exhaust, Spray Tech guns. 10&#34; to 66&#34; capacities."
+                alt="Autocoater - Auto coater manufacturer in Ahmedabad for film and enteric coating. 53% perforated pan, VFD control, 10&#34; to 66&#34; capacities. Request a quote today."
                 loading="lazy"
               />
             </div>
@@ -618,12 +622,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/coating-pan"
-            title="Conventional Coating Pan - Traditional tablet coating pan for pharmaceutical film coating. Integrated heating system, VFD drive, GMP-compliant design. Interchangeable pan sizes."
+            title="Conventional Coating Pan - Tablet coating pan manufacturer in Ahmedabad. Integrated heating, VFD drive, interchangeable pan sizes and GMP-compliant design. Request a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/Coating_Pan.png"
-                alt="Conventional Coating Pan - Traditional tablet coating pan for pharmaceutical film coating. Integrated heating system, VFD drive, GMP-compliant design. Interchangeable pan sizes."
+                alt="Conventional Coating Pan - Tablet coating pan manufacturer in Ahmedabad. Integrated heating, VFD drive, interchangeable pan sizes and GMP-compliant design. Request a quote."
                 loading="lazy"
               />
             </div>
@@ -641,12 +645,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/sifter"
-            title="Vibro Sifter - Efficient vibro sifter for particle separation. Lead-free sieves, vibro motor, castor wheels, hopper feed. Sizes 12&#34; to 60&#34;."
+            title="Vibro Sifter - Vibro sifter manufacturer in Ahmedabad. Lead-free sieves, vibro motor, hopper feed and castor wheels, in sizes 12&#34; to 60&#34;. Request a quote today."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/VibroSifter.png"
-                alt="Vibro Sifter - Efficient vibro sifter for particle separation. Lead-free sieves, vibro motor, castor wheels, hopper feed. Sizes 12&#34; to 60&#34;."
+                alt="Vibro Sifter - Vibro sifter manufacturer in Ahmedabad. Lead-free sieves, vibro motor, hopper feed and castor wheels, in sizes 12&#34; to 60&#34;. Request a quote today."
                 loading="lazy"
               />
             </div>
@@ -664,12 +668,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/super-mill"
-            title="Super Mill - Advanced super mill for dry and wet material grinding. Flame-proof, vacuum-rated, VFD control, pneumatic transfer compatible. Inline blender integration."
+            title="Super Mill - Super mill manufacturer in Ahmedabad for dry and wet grinding. Flame-proof, vacuum-rated, VFD control, inline blender integration. Request a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/super_mill.png"
-                alt="Super Mill - Advanced super mill for dry and wet material grinding. Flame-proof, vacuum-rated, VFD control, pneumatic transfer compatible. Inline blender integration."
+                alt="Super Mill - Super mill manufacturer in Ahmedabad for dry and wet grinding. Flame-proof, vacuum-rated, VFD control, inline blender integration. Request a quote."
                 loading="lazy"
               />
             </div>
@@ -687,12 +691,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/paste-kettle"
-            title="Paste Kettle - Efficient paste kettle with tilting design and VFD control. SS 304 construction, anchor impeller, built-in heating. 25-150L capacities."
+            title="Paste Kettle - Paste kettle manufacturer in Ahmedabad. Tilting design, VFD control, SS 304 build, anchor impeller and built-in heating, 25-150L. Request a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/Paste_Kettle.png"
-                alt="Paste Kettle - Efficient paste kettle with tilting design and VFD control. SS 304 construction, anchor impeller, built-in heating. 25-150L capacities."
+                alt="Paste Kettle - Paste kettle manufacturer in Ahmedabad. Tilting design, VFD control, SS 304 build, anchor impeller and built-in heating, 25-150L. Request a quote."
                 loading="lazy"
               />
             </div>
@@ -710,12 +714,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/mass-mixer"
-            title="Mass Mixer - cGMP-compliant mass mixer with paddle blades and tilting discharge. SS 304/316 options, interlocked cover, lab to large scale."
+            title="Mass Mixer - Mass mixer manufacturer in Ahmedabad. cGMP design with paddle blades, tilting discharge, SS 304/316 options, lab to large scale. Request a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/Mass_Mixer.png"
-                alt="Mass Mixer - cGMP-compliant mass mixer with paddle blades and tilting discharge. SS 304/316 options, interlocked cover, lab to large scale."
+                alt="Mass Mixer - Mass mixer manufacturer in Ahmedabad. cGMP design with paddle blades, tilting discharge, SS 304/316 options, lab to large scale. Request a quote."
                 loading="lazy"
               />
             </div>
@@ -733,12 +737,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/tray-dryer"
-            title="Tray Dryer - Industrial tray dryer for batch drying of pharmaceutical products. Multi-tray capacity, temperature control, GMP-compliant design."
+            title="Tray Dryer - Tray dryer manufacturer in Ahmedabad for pharmaceutical batch drying. Multi-tray capacity, temperature control, GMP-compliant. Request a quote today."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/tray-dryer.png"
-                alt="Tray Dryer - Industrial tray dryer for batch drying of pharmaceutical products. Multi-tray capacity, temperature control, GMP-compliant design."
+                alt="Tray Dryer - Tray dryer manufacturer in Ahmedabad for pharmaceutical batch drying. Multi-tray capacity, temperature control, GMP-compliant. Request a quote today."
                 loading="lazy"
               />
             </div>
@@ -756,12 +760,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/vacuum-tray-dryer"
-            title="Vacuum Tray Dryer - Vacuum tray dryer with heated shelves and positive pressure design. FLP control, N2 purging, safety features. Reduces drying time &amp; enables low-temperature vaporization."
+            title="Vacuum Tray Dryer - Vacuum tray dryer manufacturer in Ahmedabad. Heated shelves, FLP control and N2 purging for faster, low-temperature drying. Request a quote today."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/vacuum_tray_dryer.jpeg"
-                alt="Vacuum Tray Dryer - Vacuum tray dryer with heated shelves and positive pressure design. FLP control, N2 purging, safety features. Reduces drying time &amp; enables low-temperature vaporization."
+                alt="Vacuum Tray Dryer - Vacuum tray dryer manufacturer in Ahmedabad. Heated shelves, FLP control and N2 purging for faster, low-temperature drying. Request a quote today."
                 loading="lazy"
               />
             </div>
@@ -779,12 +783,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/rotocone-vacuum-dryer"
-            title="Rotocone Vacuum Dryer - Advanced rotocone vacuum dryer for wet cakes and slurries. Integrated cyclone, condenser, lump breaker. Heated jacket, baffles. Reduces drying time by 40-50%."
+            title="Rotocone Vacuum Dryer - Rotocone vacuum dryer manufacturer in Ahmedabad for wet cakes and slurries. Heated jacket, cyclone, condenser and lump breaker. Request a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/rotocone_vacuum_dryer.png"
-                alt="Rotocone Vacuum Dryer - Advanced rotocone vacuum dryer for wet cakes and slurries. Integrated cyclone, condenser, lump breaker. Heated jacket, baffles. Reduces drying time by 40-50%."
+                alt="Rotocone Vacuum Dryer - Rotocone vacuum dryer manufacturer in Ahmedabad for wet cakes and slurries. Heated jacket, cyclone, condenser and lump breaker. Request a quote."
                 loading="lazy"
               />
             </div>
@@ -802,12 +806,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/multi-mill"
-            title="Multi Mill - Multi-directional milling for particle size reduction. VFD speed control, impeller design, cantilever structure. Lab to production scale."
+            title="Multi Mill - Multi mill manufacturer in Ahmedabad for particle size reduction. VFD speed control, cantilever structure, lab to production scale. Request a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/Multi_Mill.png"
-                alt="Multi Mill - Multi-directional milling for particle size reduction. VFD speed control, impeller design, cantilever structure. Lab to production scale."
+                alt="Multi Mill - Multi mill manufacturer in Ahmedabad for particle size reduction. VFD speed control, cantilever structure, lab to production scale. Request a quote."
                 loading="lazy"
               />
             </div>
@@ -825,12 +829,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/octagonal-blender"
-            title="Octagonal Blender - Octagonal powder blender with VFD control and stainless steel construction. Self-positioning discharge, TC connection. 2.5 Kg to 5000 Kg capacity."
+            title="Octagonal Blender - Octagonal blender manufacturer in Ahmedabad. Stainless steel build, VFD control, self-positioning discharge, 2.5 kg to 5000 kg. Request a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/octa_blender.png"
-                alt="Octagonal Blender - Octagonal powder blender with VFD control and stainless steel construction. Self-positioning discharge, TC connection. 2.5 Kg to 5000 Kg capacity."
+                alt="Octagonal Blender - Octagonal blender manufacturer in Ahmedabad. Stainless steel build, VFD control, self-positioning discharge, 2.5 kg to 5000 kg. Request a quote."
                 loading="lazy"
               />
             </div>
@@ -848,12 +852,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/double-cone-blender"
-            title="Double Cone Blender - Double cone powder blender with VFD control and stainless steel construction. Symmetrical design, smooth discharge, TC connection. 2.5 Kg to 5000 Kg capacity."
+            title="Double Cone Blender - Double cone blender manufacturer in Ahmedabad. Stainless steel build, VFD control, smooth discharge, 2.5 kg to 5000 kg capacity. Request a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/double_cone_blender.jpg"
-                alt="Double Cone Blender - Double cone powder blender with VFD control and stainless steel construction. Symmetrical design, smooth discharge, TC connection. 2.5 Kg to 5000 Kg capacity."
+                alt="Double Cone Blender - Double cone blender manufacturer in Ahmedabad. Stainless steel build, VFD control, smooth discharge, 2.5 kg to 5000 kg capacity. Request a quote."
                 loading="lazy"
               />
             </div>
@@ -871,12 +875,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/bin-blender"
-            title="Bin Blender - Bin blender with integral hopper and discharge valve. SS 304 construction, VFD control, easy loading/unloading. 2.5 Kg to 5000 Kg capacity."
+            title="Bin Blender - Bin blender manufacturer in Ahmedabad. Integral hopper and discharge valve, SS 304 build, VFD control, 2.5 kg to 5000 kg. Request a quote today."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/bin_blender.jpg"
-                alt="Bin Blender - Bin blender with integral hopper and discharge valve. SS 304 construction, VFD control, easy loading/unloading. 2.5 Kg to 5000 Kg capacity."
+                alt="Bin Blender - Bin blender manufacturer in Ahmedabad. Integral hopper and discharge valve, SS 304 build, VFD control, 2.5 kg to 5000 kg. Request a quote today."
                 loading="lazy"
               />
             </div>
@@ -894,12 +898,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/colloid-mill"
-            title="Colloid Mill - Colloid mill for fine grinding and emulsification. Precise gap control, high shear mixing. Suitable for pastes, ointments, and suspensions."
+            title="Colloid Mill - Colloid mill manufacturer in Ahmedabad for fine grinding and emulsification of pastes, ointments and suspensions. Precise gap control. Get a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/colloid_mill.png"
-                alt="Colloid Mill - Colloid mill for fine grinding and emulsification. Precise gap control, high shear mixing. Suitable for pastes, ointments, and suspensions."
+                alt="Colloid Mill - Colloid mill manufacturer in Ahmedabad for fine grinding and emulsification of pastes, ointments and suspensions. Precise gap control. Get a quote."
                 loading="lazy"
               />
             </div>
@@ -917,12 +921,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/dust-extractor"
-            title="Dust Extractor - Industrial dust extractor for tableting machines. SS 316 contact parts, dynamic blower, 4 inlet manifolds. Reduces equipment strain and extends machine life."
+            title="Dust Extractor - Dust extractor manufacturer in Ahmedabad for tableting machines. SS 316 contact parts, dynamic blower and 4 inlet manifolds. Request a quote today."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/Dust_Extractor.png"
-                alt="Dust Extractor - Industrial dust extractor for tableting machines. SS 316 contact parts, dynamic blower, 4 inlet manifolds. Reduces equipment strain and extends machine life."
+                alt="Dust Extractor - Dust extractor manufacturer in Ahmedabad for tableting machines. SS 316 contact parts, dynamic blower and 4 inlet manifolds. Request a quote today."
                 loading="lazy"
               />
             </div>
@@ -940,12 +944,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/de-duster"
-            title="De-Duster - De-duster with vibratory action and vacuum suction. Low power consumption, minimal noise, maintenance-free. SS 316 contact parts, VFD control."
+            title="De-Duster - Tablet de-duster manufacturer in Ahmedabad. Vibratory action with vacuum suction, SS 316 contact parts, VFD control, low noise. Request a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/De_Duster.png"
-                alt="De-Duster - De-duster with vibratory action and vacuum suction. Low power consumption, minimal noise, maintenance-free. SS 316 contact parts, VFD control."
+                alt="De-Duster - Tablet de-duster manufacturer in Ahmedabad. Vibratory action with vacuum suction, SS 316 contact parts, VFD control, low noise. Request a quote."
                 loading="lazy"
               />
             </div>
@@ -963,12 +967,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/liquid-manufacturing-plant"
-            title="Liquid Manufacturing Plant - Complete liquid manufacturing system for syrups, suspensions, and liquid formulations. 1200L capacity, SS 316 construction, 8 KW heating, VFD stirrer. GMP-compliant design."
+            title="Liquid Manufacturing Plant - Liquid manufacturing plant for syrups and suspensions, built in Ahmedabad. 1200L, SS 316, 8 kW heating, VFD stirrer, GMP design. Request a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/liquid_manufacturing_plant.jpg"
-                alt="Liquid Manufacturing Plant - Complete liquid manufacturing system for syrups, suspensions, and liquid formulations. 1200L capacity, SS 316 construction, 8 KW heating, VFD stirrer. GMP-compliant design."
+                alt="Liquid Manufacturing Plant - Liquid manufacturing plant for syrups and suspensions, built in Ahmedabad. 1200L, SS 316, 8 kW heating, VFD stirrer, GMP design. Request a quote."
                 loading="lazy"
               />
             </div>
@@ -986,12 +990,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/ointment-manufacturing-plant"
-            title="Ointment Manufacturing Plant - Complete ointment manufacturing system for creams, pastes, and semi-solid formulations. 1200L capacity, SS 316 construction, 8 KW heating, high-shear stirrer. GMP-compliant design."
+            title="Ointment Manufacturing Plant - Ointment manufacturing plant for creams and semi-solids, built in Ahmedabad. 1200L, SS 316, 8 kW heating, high-shear stirrer. Request a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/ointment_manufacturing_plant.png"
-                alt="Ointment Manufacturing Plant - Complete ointment manufacturing system for creams, pastes, and semi-solid formulations. 1200L capacity, SS 316 construction, 8 KW heating, high-shear stirrer. GMP-compliant design."
+                alt="Ointment Manufacturing Plant - Ointment manufacturing plant for creams and semi-solids, built in Ahmedabad. 1200L, SS 316, 8 kW heating, high-shear stirrer. Request a quote."
                 loading="lazy"
               />
             </div>
@@ -1009,12 +1013,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/pts-blender-loading"
-            title="Powder Transfer System for Blender Loading - Pneumatic transfer system for automated blender loading. Contamination-free, GMP-compliant, variable flow control. Supports all blender types with seamless integration."
+            title="Powder Transfer System for Blender Loading - Powder transfer system for blender loading, made in Ahmedabad. Pneumatic, sealed, GMP-compliant transfer with variable flow control. Get a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/pts_blender_loading.jpg"
-                alt="Powder Transfer System for Blender Loading - Pneumatic transfer system for automated blender loading. Contamination-free, GMP-compliant, variable flow control. Supports all blender types with seamless integration."
+                alt="Powder Transfer System for Blender Loading - Powder transfer system for blender loading, made in Ahmedabad. Pneumatic, sealed, GMP-compliant transfer with variable flow control. Get a quote."
                 loading="lazy"
               />
             </div>
@@ -1032,12 +1036,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/pts-rmg-loading"
-            title="Powder Transfer System for RMG Loading - Automated powder transfer for rapid mixer granulator loading. GMP-compliant, sealed transfer, precise dosage control. Integrates seamlessly with RMG equipment."
+            title="Powder Transfer System for RMG Loading - Powder transfer system for RMG loading, made in Ahmedabad. Sealed, GMP-compliant transfer with precise dosage control. Request a quote today."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/pts_rmg_loading.jpg"
-                alt="Powder Transfer System for RMG Loading - Automated powder transfer for rapid mixer granulator loading. GMP-compliant, sealed transfer, precise dosage control. Integrates seamlessly with RMG equipment."
+                alt="Powder Transfer System for RMG Loading - Powder transfer system for RMG loading, made in Ahmedabad. Sealed, GMP-compliant transfer with precise dosage control. Request a quote today."
                 loading="lazy"
               />
             </div>
@@ -1055,12 +1059,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/pts-tablet-press-loading"
-            title="Powder Transfer System for Tablet Press Loading - Pneumatic powder transfer for automated tablet press feeding. Sealed system, flow control, low dust. Direct hopper integration. Supports all tablet press types."
+            title="Powder Transfer System for Tablet Press Loading - Powder transfer system for tablet press feeding, made in Ahmedabad. Sealed, low-dust pneumatic transfer with flow control. Request a quote today."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/pts_tablet_press_loading.jpg"
-                alt="Powder Transfer System for Tablet Press Loading - Pneumatic powder transfer for automated tablet press feeding. Sealed system, flow control, low dust. Direct hopper integration. Supports all tablet press types."
+                alt="Powder Transfer System for Tablet Press Loading - Powder transfer system for tablet press feeding, made in Ahmedabad. Sealed, low-dust pneumatic transfer with flow control. Request a quote today."
                 loading="lazy"
               />
             </div>
@@ -1078,12 +1082,12 @@
         <div class="swiper-slide-container">
           <a
             href="/products/co-mill"
-            title="Co Mill - Advanced co mill for dry and wet material grinding. Non-flame proof, vacuum-rated, dual impeller options. VFD control 100-2880 RPM, inline blender integration."
+            title="Co Mill - Co mill manufacturer in Ahmedabad for dry and wet milling. Vacuum-rated, dual impeller options, VFD control from 100 to 2880 RPM. Request a quote."
           >
             <div class="swiper-img-container">
               <img
                 src="./assets/img/Products/co_mill.jpg"
-                alt="Co Mill - Advanced co mill for dry and wet material grinding. Non-flame proof, vacuum-rated, dual impeller options. VFD control 100-2880 RPM, inline blender integration."
+                alt="Co Mill - Co mill manufacturer in Ahmedabad for dry and wet milling. Vacuum-rated, dual impeller options, VFD control from 100 to 2880 RPM. Request a quote."
                 loading="lazy"
               />
             </div>
@@ -1141,7 +1145,7 @@
 
       <div class="headline-outer-container">
   <div class="headline-container main-container">
-    <h1>Our <span>Machines</span> work for your <span>dreams</span></h1>
+    <h2>Our <span>Machines</span> work for your <span>dreams</span></h2>
     <a href="/contact">
       <div class="headline-btn basic-transition">
         Get a Quote
@@ -1198,208 +1202,6 @@
   }
 </script>
           
-    <!-- Event Schema.org Structured Data for SEO -->
-    
-        <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Event",
-  "name": "Nigeria Pharma Manufacturers' Expo & Nigeria Lab Expo - 8th Edition",
-  "description": "SSMS Engineers cordially invites you to visit us at the 8th Nigeria Pharma Manufacturers' Expo & Nigeria Lab Expo in Lagos. Meet our team at Hall 2, Booth 238 to explore our pharmaceutical processing machinery.",
-  "startDate": "2026-09-28",
-  "endDate": "2026-09-29",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "location": {
-    "@type": "Place",
-    "name": "Harbour Point, 4 Wilmot Point Road, Victoria Island",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Lagos",
-      "addressRegion": "Lagos",
-      "addressCountry": "Nigeria"
-    }
-  },
-  "organizer": {
-    "@type": "Organization",
-    "name": "SSMS Engineers",
-    "url": "https://www.ssmsengineers.com"
-  },
-  "performer": {
-    "@type": "Organization",
-    "name": "SSMS Engineers",
-    "url": "https://www.ssmsengineers.com"
-  },
-  "image": [
-    "https://www.ssmsengineers.com/assets/img/about-bg.jpg"
-  ],
-  "offers": {
-    "@type": "Offer",
-    "name": "Free entry pass",
-    "price": "0",
-    "priceCurrency": "NGN",
-    "validFrom": "2026-09-28",
-    "availability": "https://schema.org/InStock",
-    "url": "https://www.ssmsengineers.com/contact"
-  }
-}
-</script>
-        
-            <div class="events-outer-container">
-                <div class="events-container main-container">
-                    <div class="events-header">
-                        <h2 class="underlined-header">Live & Upcoming Events</h2>
-                        <p class="events-subtitle">Meet us at industry exhibitions and trade shows</p>
-                    </div>
-                    <div class="events-grid">
-                        
-                            <div class="event-card" data-start-date="2026-09-28"
-                                data-end-date="2026-09-29">
-                                <div class="event-card-main">
-                                <div class="event-card-top">
-                                    <div class="event-status-badge event-status-upcoming">
-                                        
-                                                <span class="status-dot"></span> UPCOMING
-                                                
-                                    </div>
-                                    
-                                        <span class="event-edition">
-                                            8th Edition
-                                        </span>
-                                        
-                                </div>
-
-                                <h3 class="event-name">
-                                    Nigeria Pharma Manufacturers&#39; Expo &amp; Nigeria Lab Expo
-                                </h3>
-                                <p class="event-description">
-                                    SSMS Engineers cordially invites you to visit us at the 8th Nigeria Pharma Manufacturers&#39; Expo &amp; Nigeria Lab Expo in Lagos. Meet our team at Hall 2, Booth 238 to explore our pharmaceutical processing machinery.
-                                </p>
-
-                                
-                                    <div class="event-concurrent">
-                                        <span class="concurrent-label">Concurrent Events:</span>
-                                        <div class="concurrent-tags">
-                                            
-                                                <span class="concurrent-tag">
-                                                    Nigeria Lab Expo
-                                                </span>
-                                                
-                                        </div>
-                                    </div>
-                                    
-                                </div>
-
-                                <div class="event-details">
-                                    <div class="event-detail-item">
-                                        <div class="event-detail-icon">
-                                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
-                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                                stroke-linecap="round" stroke-linejoin="round">
-                                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-                                                <line x1="16" y1="2" x2="16" y2="6"></line>
-                                                <line x1="8" y1="2" x2="8" y2="6"></line>
-                                                <line x1="3" y1="10" x2="21" y2="10"></line>
-                                            </svg>
-                                        </div>
-                                        <div class="event-detail-text">
-                                            <span class="event-detail-label">Dates</span>
-                                            <span class="event-detail-value">
-                                                
-                                                    28 - 29
-                                                            Sep
-                                                                2026
-                                                                    
-                                            </span>
-                                        </div>
-                                    </div>
-
-                                    <div class="event-detail-item">
-                                        <div class="event-detail-icon">
-                                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
-                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                                stroke-linecap="round" stroke-linejoin="round">
-                                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                                                <circle cx="12" cy="10" r="3"></circle>
-                                            </svg>
-                                        </div>
-                                        <div class="event-detail-text">
-                                            <span class="event-detail-label">Venue</span>
-                                            <span class="event-detail-value">
-                                                Harbour Point, 4 Wilmot Point Road, Victoria Island, Lagos
-                                            </span>
-                                        </div>
-                                    </div>
-
-                                    
-                                        <div class="event-detail-item event-stall-info">
-                                            <div class="event-stall-badge">
-                                                <div class="stall-item">
-                                                    <span class="stall-label">Hall No.</span>
-                                                    <span class="stall-value">
-                                                        2
-                                                    </span>
-                                                </div>
-                                                <div class="stall-divider"></div>
-                                                <div class="stall-item">
-                                                    <span class="stall-label">Booth No.</span>
-                                                    <span class="stall-value">
-                                                        238
-                                                    </span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        
-                                </div>
-                            </div>
-                            
-                    </div>
-                </div>
-            </div>
-
-            <script>
-                (function () {
-                    function checkEvents() {
-                        var section = document.querySelector('.events-outer-container');
-                        if (!section) return;
-                        var cards = section.querySelectorAll('.event-card');
-                        var visibleCount = 0;
-                        var today = new Date();
-                        today.setHours(0, 0, 0, 0);
-
-                        cards.forEach(function (card) {
-                            var endDate = new Date(card.getAttribute('data-end-date') + 'T23:59:59');
-                            var startDate = new Date(card.getAttribute('data-start-date') + 'T00:00:00');
-
-                            if (endDate < today) {
-                                // Event is past — hide it
-                                card.style.display = 'none';
-                            } else {
-                                visibleCount++;
-                                // Update status badge
-                                var badge = card.querySelector('.event-status-badge');
-                                if (badge) {
-                                    if (startDate <= today && endDate >= today) {
-                                        badge.className = 'event-status-badge event-status-live';
-                                        badge.innerHTML = '<span class="status-dot"></span> LIVE NOW';
-                                    } else {
-                                        badge.className = 'event-status-badge event-status-upcoming';
-                                        badge.innerHTML = '<span class="status-dot"></span> UPCOMING';
-                                    }
-                                }
-                            }
-                        });
-
-                        // Hide entire section if no visible events
-                        if (visibleCount === 0) {
-                            section.style.display = 'none';
-                            // Also hide Schema.org scripts for past events
-                        }
-                    }
-                    checkEvents();
-                })();
-            </script>
-            
             <div class="clients main-container" id="clients">
     <div class="swiper-container clients-container">
         <h2>Marquee Clients</h2>
@@ -1666,8 +1468,9 @@
       </div>
     </div>
     <div class="cf-form-container" id="cf-form-container">
-      <h1>Request a Quote</h1>
-      <form name="contact" method="POST" action="" data-netlify="true">
+      <h2>Request a Quote</h2>
+      <form name="contact" method="POST" action="/thank-you" data-netlify="true">
+        <input type="hidden" name="product" value="">
         <div>
           <label for="cf-name">Full Name</label>
           <input type="text" id="cf-name" name="name" class="input-t" title="Enter your Name" required>
@@ -1678,7 +1481,7 @@
         </div>
         <div>
           <label for="cf-phone">Phone Number</label>
-          <input type="text" id="cf-phone" name="phone no" title="Enter 10 numeric digits" pattern="[0-9]{10}" class="input-t" required>
+          <input type="tel" id="cf-phone" name="phone no" autocomplete="tel" title="Enter your phone number, with country code if outside India" pattern="[0-9+\(\) \-]{8,20}" class="input-t" required>
         </div>
         <div>
           <label for="cf-firm">Firm Name</label>
@@ -1695,7 +1498,6 @@
         <div class="col-colapse-2">
           <input type="submit" value="Send Enquiry &#x279C;" class="cf-send-btn">
         </div>
-        <input type="hidden" name="_next" value="https://www.ssmsengineers.com" />
       </form>
     </div>
   </div>
@@ -1945,7 +1747,7 @@
                   <path d="M0 0h48v48H0z" fill="none" />
                   <path d="M13.25 21.59c2.88 5.66 7.51 10.29 13.18 13.17l4.4-4.41c.55-.55 1.34-.71 2.03-.49C35.1 30.6 37.51 31 40 31c1.11 0 2 .89 2 2v7c0 1.11-.89 2-2 2C21.22 42 6 26.78 6 8c0-1.11.9-2 2-2h7c1.11 0 2 .89 2 2 0 2.49.4 4.9 1.14 7.14.22.69.06 1.48-.49 2.03l-4.4 4.42z" />
                 </svg></a></td>
-            <td><a href="tel:+91-9924688786" target="blank">+91-9924688786 / +91-9727792615</a></td>
+            <td><a href="tel:+919924688786">+91-9924688786</a> / <a href="tel:+919727792615">+91-9727792615</a></td>
           </tr>
           <tr>
             <td colspan="2">
@@ -2002,6 +1804,11 @@
     </div>
   </div>
 </div>
+<a class="whatsapp-fab" target="_blank" rel="noopener" aria-label="Chat with SSMS Engineers on WhatsApp"
+  href="https://wa.me/919727792615?text=Hello%20SSMS%20Engineers%2C%20I%20would%20like%20a%20quote.">
+  <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s.9 2.500 1.1 2.700 1.8 2.800 4.500 3.900c1.700.7 2.300.8 3.100.6.5-.1 1.500-.6 1.700-1.200s.2-1.100.2-1.200-.3-.2-.5-.3z"/></svg>
+</a>
+
 </body>
 
 </html>

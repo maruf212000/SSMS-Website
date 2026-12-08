@@ -519,3 +519,8 @@ New content sections styles */
         padding-right: 24px;
     }
 }
+a.inquiry-btn {
+    display: block;
+    width: fit-content;
+    text-decoration: none;
+}

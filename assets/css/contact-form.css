@@ -30,7 +30,7 @@
     grid-column: span 1;
 }
 
-.cf-form-container h1 {
+.cf-form-container h2 {
     font-size: 2rem;
     text-transform: uppercase;
     margin: 0;
@@ -40,7 +40,7 @@
     color: white;
 }
 
-.cf-form-container h1::before {
+.cf-form-container h2::before {
     content: "";
     background-color: var(--primary-color);
     width: 40px;

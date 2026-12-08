@@ -401,3 +401,11 @@
         clear: both;
     }
 }
+.topbar-contact-details a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.topbar-contact-details a:hover {
+  text-decoration: underline;
+}

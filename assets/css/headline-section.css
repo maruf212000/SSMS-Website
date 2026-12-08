@@ -4,16 +4,17 @@
     align-content: center;
 }
 
-.headline-outer-container h1 {
+.headline-outer-container h2 {
     font-size: 1.8rem;
     line-height: 1.3em;
     color: white;
     margin-bottom: 1.33em;
     font-family: "Montserrat", sans-serif;
     font-weight: bold;
+    text-align: center;
 }
 
-.headline-outer-container h1 span {
+.headline-outer-container h2 span {
     color: var(--primary-color);
 }
 
@@ -45,7 +46,7 @@
 }
 
 @media screen and (max-width: 767px) {
-    .headline-outer-container h1 {
+    .headline-outer-container h2 {
         font-size: 1.2rem;
     }
 }

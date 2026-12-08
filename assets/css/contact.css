@@ -326,3 +326,8 @@
         width: 100%;
     }
 }
+
+.info-section-details a {
+    color: inherit;
+    text-decoration: none;
+}
